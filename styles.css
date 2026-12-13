@@ -248,3 +248,60 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+#contacto .boton-whatsapp {
+    display: inline-block;
+    background-color: #25D366 !important;
+    color: white !important;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.boton-whatsapp:hover {
+    background-color: #128C7E;
+    transform: scale(1.05);
+}
+/* PRESENTACIÓN DEL ARQUITECTO */
+
+.presentacion-arquitecto {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 45px 30px;
+    background-color: #F2EEE5;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.etiqueta {
+    color: #66745C;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.presentacion-arquitecto h2 {
+    color: #263D32;
+    font-size: 32px;
+    margin: 20px 0 10px;
+}
+
+.presentacion-arquitecto h3 {
+    color: #66745C;
+    font-size: 20px;
+}
+
+.presentacion-arquitecto p {
+    color: #444;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.especialidades {
+    color: #263D32;
+    font-weight: bold;
+    margin-top: 25px;
+    letter-spacing: 1px;
+}
