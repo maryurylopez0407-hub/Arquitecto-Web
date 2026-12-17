@@ -36,6 +36,13 @@ header {
     letter-spacing: 5px;
     color: #c8b99f;
 }
+.logo img {
+    width: 220px;
+    height: 200px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
 
 nav a {
     color: white;
@@ -59,7 +66,7 @@ nav a:hover {
     background-position: center;
     display: flex;
     align-items: center;
-    padding: 70px 9%;
+    padding: 70px 4%;
     color: white;
 }
 
