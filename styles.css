@@ -42,7 +42,6 @@ header {
     object-fit: contain;
     display: block;
     margin: 0 auto;
-}
 
 nav a {
     color: white;
@@ -312,3 +311,9 @@ footer {
     margin-top: 25px;
     letter-spacing: 1px;
 }
+.logo img {
+    width: 220px;
+    height: 200px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
