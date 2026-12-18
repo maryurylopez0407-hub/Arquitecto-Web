@@ -243,8 +243,8 @@ footer {
 
 .proyecto img {
     width: 100%;
-    height: 250px;
-    object-fit: cover;
+    height: 270px;
+    object-fit: contain;
     display: block;
 }
 
@@ -265,6 +265,7 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
 #contacto .boton-whatsapp {
     display: inline-block;
     background: linear-gradient(135deg, #25D366, #128C7E);
@@ -344,4 +345,28 @@ footer {
     #contacto .boton-whatsapp {
         box-shadow: 0 6px 22px rgba(37, 211, 102, 0.55);
     }
+}
+
+.volver-inicio {
+    position: fixed;
+    bottom: 25px;
+    right: 20px;
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, #25D366, #128C7E);
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 5px 18px rgba(18, 140, 126, 0.4);
+    z-index: 999;
+    transition: 0.3s;
+}
+
+.volver-inicio:hover {
+    transform: translateY(-5px);
 }
