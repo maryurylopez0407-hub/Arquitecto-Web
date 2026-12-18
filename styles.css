@@ -364,7 +364,15 @@ footer {
     justify-content: center;
     box-shadow: 0 5px 18px rgba(18, 140, 126, 0.4);
     z-index: 999;
-    transition: 0.3s;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    opacity: 0;
+    visibility: hidden;
+
+}
+
+.volver-inicio.mostrar {
+    opacity: 1;
+    visibility: visible;
 }
 
 .volver-inicio:hover {
